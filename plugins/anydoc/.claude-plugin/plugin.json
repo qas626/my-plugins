@@ -1,0 +1,10 @@
+{
+  "name": "anydoc",
+  "description": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV and PDF files to Markdown using the anydoc CLI (skill from firecrawl/anydoc).",
+  "version": "1.0.0",
+  "author": { "name": "Firecrawl", "url": "https://github.com/firecrawl/anydoc" },
+  "homepage": "https://github.com/firecrawl/anydoc",
+  "repository": "https://github.com/firecrawl/anydoc",
+  "license": "MIT",
+  "skills": ["./skills/convert-documents-to-markdown"]
+}

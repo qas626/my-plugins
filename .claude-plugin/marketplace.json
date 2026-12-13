@@ -2,6 +2,8 @@
   "name": "my-plugins",
   "owner": { "name": "Qasim Amin" },
   "plugins": [
-    { "name": "watermarks-remover", "source": "./plugins/watermarks-remover" }
+    { "name": "watermarks-remover", "source": "./plugins/watermarks-remover" },
+    { "name": "humanizer", "source": "./plugins/humanizer" },
+    { "name": "anydoc", "source": "./plugins/anydoc" }
   ]
 }
