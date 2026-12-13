@@ -1,0 +1,7 @@
+{
+  "name": "my-plugins",
+  "owner": { "name": "Qasim Amin" },
+  "plugins": [
+    { "name": "watermarks-remover", "source": "./plugins/watermarks-remover" }
+  ]
+}
