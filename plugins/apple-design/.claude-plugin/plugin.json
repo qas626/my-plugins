@@ -1,0 +1,6 @@
+{
+  "name": "apple-design",
+  "description": "Apple-style interface design and fluid motion for the web: gestures, springs, sheets, materials, typography.",
+  "version": "1.0.0",
+  "skills": ["./skills/apple-design"]
+}
